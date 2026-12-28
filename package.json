@@ -1,0 +1,38 @@
+{
+  "name": "@syncfusion/ej2-js-workflow-designer",
+  "version": "0.0.1",
+  "description": "Essential JS 2 - Workflow Designer Showcase",
+  "author": "Syncfusion Inc.",
+  "license": "SEE LICENSE IN license",
+  "dependencies": {
+    "@microsoft/signalr": "8.0.7",
+    "@syncfusion/ej2-buttons": "*",
+    "@syncfusion/ej2-dropdowns": "*",
+    "@syncfusion/ej2-fluent2-theme": "*",
+    "@syncfusion/ej2-inputs": "*",
+    "@syncfusion/ej2-interactive-chat": "*",
+    "@syncfusion/ej2-navigations": "*",
+    "@syncfusion/ej2-notifications": "*",
+    "@syncfusion/ej2-popups": "*",
+    "@syncfusion/ej2-workflow-designer": "*"
+  },
+  "devDependencies": {
+    "@syncfusion/ej2-showcase-helper": "*",
+    "css-loader": "^6.11.0",
+    "file-loader": "^6.2.0",
+    "html-webpack-plugin": "^5.6.0",
+    "jsdom": "^24.1.3",
+    "mini-css-extract-plugin": "^2.9.1",
+    "terser-webpack-plugin": "^5.3.10",
+    "webpack": "^5.95.0",
+    "webpack-cli": "^5.1.4",
+    "webpack-dev-server": "^5.2.2"
+  },
+  "scripts": {
+    "start": "webpack-dev-server --open --mode development",
+    "build": "webpack --mode production",
+    "test": "node --import ./tests/register.mjs --test \"tests/*.test.mjs\"",
+    "ci-publish": "gulp publish-sample",
+    "hide-license": "gulp hide-license"
+  }
+}
